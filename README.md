@@ -11,10 +11,10 @@
 
 ## 🌟 Key Technical Features
 
-* **Dynamic Grid Generation:** Implements a randomized algorithm to ensure a unique grid layout for every session, maximizing replayability.
-* **State Machine Logic:** Robustly manages game states (Matching, Mismatching, and Score tracking) to ensure seamless UI transitions.
-* **Asynchronous UX:** Utilizes `Timer` controls and asynchronous delays to handle card visibility and interaction flow without blocking the main UI thread.
-* **Efficient Asset Management:** Leverages `ImageList` and memory-mapped resource handling for a low memory footprint.
+* **Dynamic Grid Generation:** The 16 cards are shuffled with `Random` at every start, so the pairs lie in new places each time.
+* **Game State:** Keeps the first and the second card, compares them, and counts the pairs. The game ends after 8 pairs. An open card cannot be chosen again.
+* **Timers Without Blocking:** Two `Timer` controls show all cards for 3 seconds at the start and close two different cards after 1 second. The window stays responsive meanwhile.
+* **Icons Without Image Files:** The pictures on the cards are characters of the Webdings font, so the game loads no images.
 
 ## 🛠 Tech Stack & Tools
 
