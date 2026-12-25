@@ -81,6 +81,14 @@ namespace Hafıza_Oyunu
         private void Buton_Click(object sender, EventArgs e)
         {
             Button btn = sender as Button;
+
+            // An open card is not a new choice, and two different cards have to close before the next one opens.
+            // البطاقة المفتوحة ليست اختيارًا جديدًا، ويجب أن تُغلق البطاقتان المختلفتان قبل فتح بطاقة أخرى
+            if (btn.ForeColor == Color.Black || t2.Enabled)
+            {
+                return;
+            }
+
             if (first  == null)
             {
                 first = btn;
