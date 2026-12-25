@@ -24,7 +24,6 @@
 * **Architecture:** Event-Driven Architecture
 
 ## 📸 Screenshots
-> *Place your game screenshots in a folder named `Screenshots` to display them here.*
 
 ![Game Preview](Screenshots/memory-match-preview.jpg)
 
@@ -32,7 +31,7 @@
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/Mainalashram/Csharp-Memory-Challenge.git](https://github.com/Mainalashram/Csharp-Memory-Challenge.git)
+    git clone https://github.com/Mainalashram/Memory-Match-Pro.git
     ```
 2.  **Open in Visual Studio:**
     * Open the `.sln` file.
@@ -42,11 +41,14 @@
 
 ## 📁 Project Structure
 ```text
-├── src/                # Source code files (.cs)
-├── Assets/             # Game icons and graphical resources
-├── Screenshots/        # Preview images for GitHub documentation
+├── Form1.cs            # Game logic: shuffling, matching and timers
+├── Form1.Designer.cs   # The window with its 16 cards
+├── Program.cs          # Starts the application
+├── Properties/         # Assembly information, resources and settings
+├── Screenshots/        # Preview image for this page
+├── Hafıza Oyunu.sln    # Solution file for Visual Studio
 └── README.md           # Project documentation
-
+```
 
 ---
 
